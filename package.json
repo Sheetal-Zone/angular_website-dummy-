@@ -1,0 +1,32 @@
+{
+  "name": "angular-web-app-project",
+  "version": "1.0.0",
+  "description": "Angular Web Application with E2E Testing Suite",
+  "private": true,
+  "scripts": {
+    "website:install": "cd website && npm install && cd backend && npm install",
+    "website:start": "cd website && npm start",
+    "website:dev": "cd website && npm run dev",
+    "website:build": "cd website && npm run build",
+    "website:backend": "cd website/backend && npm start",
+    "website:backend:dev": "cd website/backend && npm run dev",
+    "test:e2e:install": "cd e2e-tests && npm install",
+    "test:e2e": "cd e2e-tests && npm run test:e2e",
+    "test:e2e:open": "cd e2e-tests && npm run test:e2e:open",
+    "test:e2e:all": "cd e2e-tests && npm run test:e2e:all",
+    "install:all": "npm run website:install && npm run test:e2e:install",
+    "start:all": "concurrently \"npm run website:start\" \"npm run website:backend\"",
+    "dev:all": "concurrently \"npm run website:dev\" \"npm run website:backend:dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "angular",
+    "e2e",
+    "cypress",
+    "testing"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
